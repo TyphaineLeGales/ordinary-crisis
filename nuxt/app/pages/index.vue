@@ -5,7 +5,7 @@
       <h1 class="text-5xl uppercase font-bold absolute text-toxic-violet-full p-3"> Ordinary crisis</h1>
       <p class="absolute bottom-2 text-toxic-violet-full uppercase p-3 text-xs xl:text-lg">
         <!-- A project <NuxtLink to="/about" disabled>about</NuxtLink> -->
-        A project about
+        A project <NuxtLink to="/about">about</NuxtLink>
         <br>
         petroleum and music |
         <br>

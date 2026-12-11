@@ -4,7 +4,7 @@
       class="w-full max-w-7xl md:w-2/3 bg-white-full md:m-6
              p-6 flex flex-col md:flex-row"
     >
-      <div class="md:w-2/3 w-full">
+      <div class="md:w-2/3 w-full mr-6">
         <PortableText :value="about[0].body" />
       </div>
 
