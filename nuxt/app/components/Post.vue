@@ -1,10 +1,10 @@
 <template>
     <div class="py-6">
         <h2 class="text-5xl  uppercase text-toxic-violet-full ">{{ post.title }}</h2>
+        <ul class="flex flex-wrap mt-3"> <li v-for="tag in post.tags" class="pr-3 flex underline text-toxic-violet-full"><p>{{ tag }}</p></li></ul>
         <div class="mt-3">
             <h3 class="font-semibold">{{ post.author }}</h3>
-            <ul class="flex"><li v-for="tag in post.tags" class="pr-3"><p>{{ tag }}</p></li></ul>
-            <p class="font-medium">{{ new Date(post.publishedAt).toLocaleDateString() }}</p>
+            <p class="font-medium text-xs">{{ new Date(post.publishedAt).toLocaleDateString() }}</p>
         </div>
     </div>
     <SanityImage
